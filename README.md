@@ -56,6 +56,22 @@ Usage:
 
 Any flags you do not recognize are passed straight through to `opencode run`.
 
+### ollama_keepalive_proxy.py
+
+Proxy for opencode local ollama without header limit and other timeouts error
+config in opencode.json in _provider_:
+
+    "ollama_keepalive_proxy.py": {
+      "name": "Ollama (local)",
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "http://127.0.0.1:11435/v1",
+        "apiKey": "ollama-local",
+        "timeout": false
+      }
+    },
+
+
 ## /js/
 
 ### youtube-remove-video-from-WatchLater.js
